@@ -5,3 +5,5 @@ Test *a = [Test new];
 printf("%d \n",[a fuga]);
 // printf("%d \n",a.fuga);でもよい（sugar syntaxと言って簡易記法になる。）
 [a echo];
+
+インスタンス変数（メンバー変数）
