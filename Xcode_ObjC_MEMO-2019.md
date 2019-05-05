@@ -21,3 +21,7 @@ ObjCガーベジコレクションのようなメモリの自動解放はやっ�
 
 [[xxx alloc] xxxWith～];　//release不要
 ```
+
+1. allocを書いたら、即releaseを書くべし。
+2. メンバ変数直アクセスはNG。ポインタをオブジェクト内で保持する場合は必ずプロパティ経由にすべし。
+参考記事 Qiita @yuch_iさん：https://qiita.com/yuch_i/items/0d56abe51b82e6d54e63
