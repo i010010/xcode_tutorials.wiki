@@ -14,7 +14,10 @@ ObjCガーベジコレクションのようなメモリの自動解放はやっ�
 
 ``
 [[xxx alloc] init];　//release必要
+
 [[[xxx alloc] init] autorelease];　//release不要
+
 [[xxx alloc] initWith～];　//release必要
+
 [[xxx alloc] xxxWith～];　//release不要
 ``
