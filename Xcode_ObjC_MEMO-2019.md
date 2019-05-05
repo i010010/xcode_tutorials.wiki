@@ -4,6 +4,8 @@
 Build Setting --> ALL 「ARC」で検索。
 Objective-C Automatic Reference Counting: YES/NO
 
+
+# メモリ管理に関係する基本
 ObjCガーベジコレクションのようなメモリの自動解放はやってくれない。
 参考記事 虎の巻さん：https://iphone-tora.sakura.ne.jp/kihon_objective-c.html
 
