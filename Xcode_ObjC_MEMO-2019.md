@@ -147,3 +147,35 @@ ObjCガーベジコレクションのようなメモリの自動解放はやっ�
 }
 */
 ```
+
+    ViewController2 *vc2 = [[ViewController2 alloc] init];
+    vc2.delegate = self;
+    [self logAlert];
+
+vc1
+#import <UIKit/UIKit.h>
+@class ViewController2;
+@protocol ViewController2Delegate <NSObject>
+-(void)logAlert; <- debug
+@end
+
+@interface ViewController2 : UIViewController
+@property (nonatomic, weak) id<ViewController2Delegate> delegate;
+@end
+
+
+@implementation ViewController2
+
+- (void)viewDidLoad {
+    [super viewDidLoad];
+    // Do any additional setup after loading the view.
+    
+    [self.delegate logAlert];
+
+}
+
+- (void)logAlert{
+    
+    NSLog(@"hello");
+    
+}
